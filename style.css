@@ -1,0 +1,19 @@
+img{
+    width: 100%;
+}
+.container{
+    width: 90%;
+}
+.smallLayerImage{
+    width: 50%;
+    background-image:url(images/car3.jpeg) ;
+    background-position: center;
+    background-size: cover;
+    height: 50vh;
+}
+.smallLayerImage i {
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    margin: 1rem ;
+}
